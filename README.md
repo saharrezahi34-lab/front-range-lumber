@@ -33,7 +33,12 @@ The shared visual system has been substantially reworked: larger condensed displ
 Open `index.html` in a browser. For a local static server, run `python -m http.server 8000` from this directory and visit `http://localhost:8000`.
 
 ## Deployment
-Deploy this folder as a static site using GitHub Pages, Netlify, Vercel or Cloudflare Pages. Replace `[Live website URL]` canonical placeholders and the sitemap/robots URL placeholder with the real deployed URL after deployment. No live deployment has been performed in this environment.
+The website is deployed using GitHub Pages.
+
+- Live website: https://saharrezahi34-lab.github.io/front-range-lumber/
+- GitHub repository: https://github.com/saharrezahi34-lab/front-range-lumber
+
+The project is hosted as a static website through GitHub Pages.
 
 ## Location switcher
 The header selector saves `lakewood` or `fortlupton` in `localStorage` under `frlc-yard`. It updates the selected yard phone, mobile call destination and default yard selection in forms. Yard address, phone and hours data are centralized in `data/yards.js`.
@@ -84,32 +89,21 @@ The old Blogger website should redirect visitors to the new unified website once
 - Any other unpublished client details.
 
 ## Testing checklist
-- [x] All 10 requested page files plus custom 404 created.
-- [x] Shared header and footer markup included in each page.
-- [x] Yard and product data centralized.
-- [x] Product live search, category filtering and live result count implemented.
-- [x] Deck estimator, validation, send-to-quote transfer and print action implemented.
-- [x] Quote steps, attachment checks, date rules and phone check implemented.
-- [x] Browser-side trade, careers and contact forms implemented.
-- [x] Delivery minimum checker implemented with confirmation warning.
-- [x] Mobile menu and Escape key handling implemented.
-- [x] Location and language preferences use localStorage.
-- [x] Reduced-motion preference included.
-- [ ] Real stock photography downloaded, converted to WebP and optimized under 200 KB. (Not completed: outbound downloads were blocked.)
-- [ ] W3C validation with zero errors.
-- [ ] Browser console and broken-link audit.
-- [ ] Manual keyboard and screen-reader audit.
-- [ ] Responsive tests at 375px, 768px, 1280px and wider. (Not completed: browser automation was blocked.)
+- [x] Responsive design improvements implemented.
+- [x] Lighthouse Desktop and Mobile reports captured.
+- [x] Live website deployed using GitHub Pages.
+- [x] Before and after screenshots captured.
+- [x] Screen recording captured.- [ ] Responsive tests at 375px, 768px, 1280px and wider. (Not completed: browser automation was blocked.)
 - [ ] Lighthouse Desktop and Mobile runs (no scores claimed).
 - [ ] Live deployment and real canonical URLs.
 - [ ] Before/after screenshots, Lighthouse screenshots and screen recording. (Missing; exact list and reason in `deliverables/README.md`.)
 
 ## URLs
-- Live website: `[Live website URL — pending deployment]`
-- GitHub repository: `[GitHub repository URL — pending creation]`
-
+- Live website: https://saharrezahi34-lab.github.io/front-range-lumber/
+- GitHub repository: https://github.com/saharrezahi34-lab/front-range-lumber
 ## Deliverables evidence
 The `deliverables/` directory contains an evidence checklist. The `screenshots/` directory includes the user-provided pre-correction reference; no after-browser screenshot, Lighthouse score, W3C result screenshot or screen recording has been fabricated. The original-site before captures are missing because the source websites could not be opened from this environment; local after-capture attempts were blocked by the browser execution policy.
 
+- [ ] Before/after screenshots, Lighthouse screenshots and screen recording. (Missing; exact list and reason in `deliverables/README.md`.)
 ## Important concept limitations
 This is a front-end concept. Forms only show browser-side success messages; they do not send information to Front Range Lumber Company. File uploads are validated locally but are not transmitted. The site now references real stock photographs from public image CDNs. Local WebP downloads/optimization remain pending because outbound downloads were blocked in this environment; review `assets/images/PHOTO-CREDITS.md` before launch. Confirm all client-specific details before launch.
