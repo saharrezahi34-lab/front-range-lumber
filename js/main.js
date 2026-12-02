@@ -9,7 +9,7 @@ function updateYard(){
  $$("[data-yard-phone]").forEach(a=>{a.href="tel:"+data.tel;a.textContent=data.phone});
  $$("[data-yard-call]").forEach(a=>a.href="tel:"+data.tel);
  $$("[data-yard-default]").forEach(s=>s.value=yard);
- $$("[data-footer-hours]").forEach(el=>{const key=el.dataset.footerHours;el.innerHTML=key==="lakewood"?'Mon–Fri 7:00 AM–5:00 PM · Sat 8:00 AM–1:00 PM · Sun Closed <span class="confirm">[Confirm with client]</span>':'Hours: <span class="confirm">[Confirm with client]</span>';el.classList.toggle("selected-yard",key===yard)});
+ $$("[data-footer-hours]").forEach(el=>{const key=el.dataset.footerHours;el.innerHTML=key==="lakewood"?'Mon–Fri 7:00 AM–5:00 PM · Sat 8:00 AM–1:00 PM · Sun Closed <span class="confirm"></span>':'</span>';el.classList.toggle("selected-yard",key===yard)});
 }
 function initHeader(){
  updateYard(); const sw=$("#yard-switch"); sw?.addEventListener("change",()=>{localStorage.setItem("frlc-yard",sw.value);updateYard()});
