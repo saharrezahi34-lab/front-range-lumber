@@ -113,4 +113,3 @@ The `deliverables/` directory contains an evidence checklist. The `screenshots/`
 
 ## Important concept limitations
 This is a front-end concept. Forms only show browser-side success messages; they do not send information to Front Range Lumber Company. File uploads are validated locally but are not transmitted. The site now references real stock photographs from public image CDNs. Local WebP downloads/optimization remain pending because outbound downloads were blocked in this environment; review `assets/images/PHOTO-CREDITS.md` before launch. Confirm all client-specific details before launch.
-# front-range-lumber
