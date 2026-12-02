@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<!-- Replace [Live website URL] after deployment. -->
+<url><loc>[Live website URL]/</loc></url>
+<url><loc>[Live website URL]/products.html</loc></url>
+<url><loc>[Live website URL]/deck-estimator.html</loc></url>
+<url><loc>[Live website URL]/delivery.html</loc></url>
+<url><loc>[Live website URL]/locations.html</loc></url>
+<url><loc>[Live website URL]/about.html</loc></url>
+<url><loc>[Live website URL]/contractors.html</loc></url>
+<url><loc>[Live website URL]/careers.html</loc></url>
+<url><loc>[Live website URL]/request-a-quote.html</loc></url>
+<url><loc>[Live website URL]/contact.html</loc></url>
+</urlset>

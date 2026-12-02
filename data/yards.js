@@ -1,0 +1,4 @@
+window.YARD_DATA = {
+ lakewood:{name:"Lakewood",phone:"(303) 988-5980",tel:"+13039885980",tollFree:"(800) 401-5980",address:"1741 S. Wadsworth Blvd., Lakewood, CO 80232",hoursConfirmed:false,hours:{1:["07:00","17:00"],2:["07:00","17:00"],3:["07:00","17:00"],4:["07:00","17:00"],5:["07:00","17:00"],6:["08:00","13:00"],0:null},hoursLabel:"Mon–Fri 7:00 AM–5:00 PM · Sat 8:00 AM–1:00 PM · Sun Closed [Confirm with client]"},
+ fortlupton:{name:"Fort Lupton",phone:"(720) 683-7162",tel:"+17206837162",address:"805 14th Street, Fort Lupton, CO 80621",hoursConfirmed:false,hours:null,hoursLabel:"[Confirm with client]"}
+};

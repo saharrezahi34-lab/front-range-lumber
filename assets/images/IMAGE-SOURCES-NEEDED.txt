@@ -1,0 +1,21 @@
+MANDATORY PHOTO REPLACEMENT MANIFEST — NOT COMPLETE
+
+The files currently in this directory are small SVG concept illustrations, not real photography. They must not be treated as final photo assets. Replace each with a different licensed Unsplash/Pexels photo, download locally, convert to WebP, and ensure each output is under 200 KB. Keep each alt text specific to the actual downloaded image.
+
+hero-lumberyard.svg -> wide exterior lumberyard / timber stacks, hero crop
+contractor.svg -> contractor or carpenter working with lumber
+homeowner.svg -> finished residential outdoor living / deck project
+lumber.svg -> dimensional lumber stacks
+ deck-build.svg -> active wood deck construction (remove leading space in this manifest only; filename has no leading space)
+decking.svg -> finished wood or composite decking close-up
+fencing.svg -> completed wood fence / fence installation
+siding.svg -> residential exterior wood or composite siding
+windows.svg -> exterior windows and patio doors
+hardware.svg -> building hardware, fasteners and finishing supplies
+lakewood-yard.svg -> lumberyard / yard material stacks
+fortlupton-yard.svg -> distinct lumberyard / material yard photo
+timber-stack.svg -> close timber or board-stack detail
+delivery.svg -> lumber delivery truck or staged building materials
+social-share.svg -> locally designed Open Graph image (may be composed from a real photo)
+
+Do not reuse one photograph for multiple filenames. Do not use client-owned photos, staff portraits, or manufacturer logos. Confirm stock-photo licence/usage terms before launch.
